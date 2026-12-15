@@ -1,0 +1,6 @@
+name: '${pluginName}'
+version: '${version}'
+main: net.hellyard.plugintemplate.paper.PluginTemplatePlugin
+api-version: '${apiVersion}'
+author: creatorfromhell
+website: https://hellyard.net
