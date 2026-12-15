@@ -11,7 +11,8 @@ Java 21 / Paper 1.21.4 starter with API and Paper modules, BoostedYAML and stand
 
 ## Configuration
 
-config.yml starts with only config.version: 1 (nested YAML). MainConfig uses that route for automatic updates. Increase the integer when changing defaults. Existing custom values and unknown keys are retained by updater settings. Access settings through configuration().yaml() or configuration().getYaml(); call configuration().save() to persist edits. reloadConfiguration() reloads from disk. Do not use Bukkit's getConfig() for this document.
+config.yml starts with only config.version: 1 (nested YAML).
+MainConfig uses that route for automatic updates. Increase the integer when changing defaults. Existing custom values and unknown keys are retained by updater settings. Access settings through configuration().yaml() or configuration().getYaml(); call configuration().save() to persist edits. reloadConfiguration() reloads from disk. Do not use Bukkit's getConfig() for this document.
 
 ## Gradle
 
@@ -19,4 +20,4 @@ config.yml starts with only config.version: 1 (nested YAML). MainConfig uses tha
 - verifyGoogleJavaFormat: fail on formatting violations; wired into check.
 - :Paper:shadowJar: build installable plugin.
 - publishToMavenLocal: publish API and Paper artifacts locally.
-- publish: publish to CodeMC with GRADLE_PROJECT_MAVEN_USERNAME and GRADLE_PROJECT_MAVEN_PASSWORD.
+- publish: publish to CodeMC.
